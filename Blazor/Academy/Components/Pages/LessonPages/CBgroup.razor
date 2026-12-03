@@ -49,6 +49,14 @@
 		Context.Schedule
 		.Where(l => l.group == Group.group_id)
 		.Max(l => l.date);
+
+		string query = $"SET DATEFIRST 1; SELECT dbo.GetNextLearningDate(N'{Group.group_name.Trim()}', N'{Lesson.date}') AS VALUE";
+		//var chtototam =
+		Lesson.date = 
+		Context.Database
+		.SqlQueryRaw<DateOnly>(query).AsEnumerable()
+		.First();
+
 		GroupChanged.InvokeAsync(Group);
 	}
 }
