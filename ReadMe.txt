@@ -6,6 +6,19 @@ https://learn.microsoft.com/en-us/shows/vstips/enhanced-scrollbar-everything-you
 
 !!! Fn+Tab	!!! (Win+"+", Win+Escape)
 
+TOREAD: https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/statements/yield
+
+/////////////////////////////////////////////////////////////////////
+////////////				 MVC						/////////////
+/////////////////////////////////////////////////////////////////////
+
+ContosoUnivercity tutorial:
+https://learn.microsoft.com/en-us/previous-versions/aspnet/core/data/ef-mvc/intro?view=aspnetcore-9.0
+
+/////////////////////////////////////////////////////////////////////
+////////////				Blazor						/////////////
+/////////////////////////////////////////////////////////////////////
+
 TODO:
 1. Организовать расписание в виде календаря;
 2. При добавлении расписания НЕ должны предлагаться дисциплины DONE
