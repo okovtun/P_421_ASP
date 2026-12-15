@@ -9,11 +9,22 @@ https://learn.microsoft.com/en-us/shows/vstips/enhanced-scrollbar-everything-you
 TOREAD: https://learn.microsoft.com/ru-ru/dotnet/csharp/language-reference/statements/yield
 
 /////////////////////////////////////////////////////////////////////
-////////////				 MVC						/////////////
+////////////					MVC						/////////////
 /////////////////////////////////////////////////////////////////////
 
 ContosoUnivercity tutorial:
 https://learn.microsoft.com/en-us/previous-versions/aspnet/core/data/ef-mvc/intro?view=aspnetcore-9.0
+
+TODO:
+0. Сделать BackUp Базы P_421;
+1. В Solution 'MVC' добавить проект 'Academy';
+2. В проекте 'Academy' подключить Базу 'P_421_Import';
+3. Добавить страницы для:
+	Направлений обучения;
+	Групп;
+	Студентов;
+	Дисциплин;
+	Преподавателей;
 
 /////////////////////////////////////////////////////////////////////
 ////////////				Blazor						/////////////
