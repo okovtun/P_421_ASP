@@ -14,8 +14,8 @@ namespace ContosoUnivercity.Data
         {
         }
 
-        public DbSet<ContosoUnivercity.Models.Student> Student { get; set; } = default!;
-        public DbSet<ContosoUnivercity.Models.Course> Course { get; set; } = default!;
-        public DbSet<ContosoUnivercity.Models.Enrollment> Enrollment { get; set; } = default!;
+        public DbSet<ContosoUnivercity.Models.Student> Students { get; set; } = default!;
+        public DbSet<ContosoUnivercity.Models.Course> Courses { get; set; } = default!;
+        public DbSet<ContosoUnivercity.Models.Enrollment> Enrollments { get; set; } = default!;
     }
 }

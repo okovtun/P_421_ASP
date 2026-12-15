@@ -12,7 +12,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace ContosoUnivercity.Migrations
 {
     [DbContext(typeof(ContosoUnivercityContext))]
-    [Migration("20261215114643_CUmigration")]
+    [Migration("20261215121550_CUmigration")]
     partial class CUmigration
     {
         /// <inheritdoc />
@@ -39,7 +39,7 @@ namespace ContosoUnivercity.Migrations
 
                     b.HasKey("CourseID");
 
-                    b.ToTable("Course");
+                    b.ToTable("Courses");
                 });
 
             modelBuilder.Entity("ContosoUnivercity.Models.Enrollment", b =>
@@ -65,7 +65,7 @@ namespace ContosoUnivercity.Migrations
 
                     b.HasIndex("StudentID");
 
-                    b.ToTable("Enrollment");
+                    b.ToTable("Enrollments");
                 });
 
             modelBuilder.Entity("ContosoUnivercity.Models.Student", b =>
@@ -89,7 +89,7 @@ namespace ContosoUnivercity.Migrations
 
                     b.HasKey("ID");
 
-                    b.ToTable("Student");
+                    b.ToTable("Students");
                 });
 
             modelBuilder.Entity("ContosoUnivercity.Models.Enrollment", b =>
