@@ -1,0 +1,4 @@
+﻿.table-container
+{
+	min-height:68vh;	/*	Viewport height - высота видимой части браузера в процентном отношении	*/
+}

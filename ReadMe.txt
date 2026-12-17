@@ -16,6 +16,9 @@ ContosoUnivercity tutorial:
 https://learn.microsoft.com/en-us/previous-versions/aspnet/core/data/ef-mvc/intro?view=aspnetcore-9.0
 
 TODO:
+1. Реализовать сортировку, поиск и Pagination на остальных страницах (Courses, Enrollments);
+
+TODO:
 0. Сделать BackUp Базы P_421;
 1. В Solution 'MVC' добавить проект 'Academy';
 2. В проекте 'Academy' подключить Базу 'P_421_Import';
