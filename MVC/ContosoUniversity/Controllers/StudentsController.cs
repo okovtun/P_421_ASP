@@ -33,7 +33,12 @@ namespace ContosoUniversity.Controllers
 				IQueryable<Student> students = from student in _context.Students select student;
 
 			if (!String.IsNullOrEmpty(searchString))
-				students = students.Where(s => s.LastName.Contains(searchString) || s.FirstName.Contains(searchString));
+				students = students.Where
+					(
+						s => s.LastName.Contains(searchString)
+						|| 
+						s.FirstName.Contains(searchString)
+					);
 
 			switch (sortOrder)
 			{
